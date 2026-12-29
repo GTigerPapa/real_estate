@@ -835,6 +835,7 @@ month,series_id,value
 2026-09,kb_seoul_apt,109.352
 2026-10,kb_seoul_apt,110.019
 2026-11,kb_seoul_apt,110.77
+2026-12,kb_seoul_apt,111.014
 2013-01,kb_seoul_apt_jeonse,62.069
 2013-02,kb_seoul_apt_jeonse,62.347
 2013-03,kb_seoul_apt_jeonse,62.675
@@ -1002,6 +1003,7 @@ month,series_id,value
 2026-09,kb_seoul_apt_jeonse,108.164
 2026-10,kb_seoul_apt_jeonse,108.701
 2026-11,kb_seoul_apt_jeonse,109.536
+2026-12,kb_seoul_apt_jeonse,110.112
 2013-01,ktb3,2.75
 2013-02,ktb3,2.7
 2013-03,ktb3,2.6
@@ -1335,6 +1337,7 @@ month,series_id,value
 2026-08,mort_rate,4.66
 2026-09,mort_rate,4.88
 2026-10,mort_rate,4.98
+2026-11,mort_rate,4.96
 2013-01,permit_gyeonggi,6254
 2013-02,permit_gyeonggi,10686
 2013-03,permit_gyeonggi,16027
